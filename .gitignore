@@ -1,0 +1,23 @@
+# Node Modules
+node_modules/
+
+# Environment Variables
+.env
+
+# Uploaded Files
+uploads/
+
+# Logs
+*.log
+
+# Mac Files
+.DS_Store
+
+# Build Files
+dist/
+
+# Vite
+.vite/
+
+# Coverage
+coverage/
