@@ -1,27 +1,55 @@
-{
-  "name": "backend",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "dependencies": {
-    "@google/genai": "^2.10.0",
-    "cors": "^2.8.6",
-    "dotenv": "^17.4.2",
-    "express": "^5.2.1",
-    "groq-sdk": "^1.3.0",
-    "mongoose": "^9.7.2",
-    "multer": "^2.2.0",
-    "pdfjs-dist": "^6.0.227"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
-  }
-}
+Skill Match AI
+Overview
+
+Skill Match AI is an AI-powered resume evaluation platform that compares a candidate's resume against a target job description and provides intelligent hiring insights.
+
+Features
+Resume PDF Upload
+Job Description Analysis
+Match Percentage Calculation
+Strength Identification
+Missing Skill Detection
+AI Generated Interview Questions
+Personalized Learning Roadmap
+Hiring Manager Feedback
+Tech Stack
+
+Frontend:
+
+React
+Axios
+Vite
+
+Backend:
+
+Node.js
+Express.js
+Multer
+PDF Parsing
+
+AI:
+
+Groq API
+Llama 3.3 70B
+Architecture
+
+Frontend → Express API → PDF Extraction → Groq LLM → Structured JSON → UI
+
+Run Locally
+
+Frontend:
+
+cd frontend
+npm install
+npm run dev
+
+Backend:
+
+cd backend
+npm install
+npm run dev
+
+Environment Variables:
+
+GROQ_API_KEY=your_key
+PORT=8000
